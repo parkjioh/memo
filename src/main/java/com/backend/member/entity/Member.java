@@ -1,4 +1,4 @@
-package com.memo.member;
+package com.backend.member.entity;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -21,6 +21,12 @@ public class Member {
     private String address;
 
     public Member(String name, String email, String address) {
+        this.name = name;
+        this.email = email;
+        this.address = address;
+    }
+
+    public void update(String name, String email, String address) {
         this.name = name;
         this.email = email;
         this.address = address;
